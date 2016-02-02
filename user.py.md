@@ -11,7 +11,7 @@ Contains only one method,
 ### Keys:
 Some of the keys of the returned `OrderedDict()` are `real_name`, `username`, `about_me`, `country`, `institution` which are self explanatory.
 
-* `complete_problem` : Returns a dictionary with the keys as the contest in which the problems are solved ( also `Practice Problems` and the value is a list of all the problems solved in that contest.
+* `complete_problem` : Returns a dictionary with the keys as the contest in which the problems are solved ( also `Practice Problems` ). The value is a list of all the problem codes of the problems solved in that contest.
 
 * `partial_problem` : Similar to the above, except partially solved problems are returned in a similar manner.
 
